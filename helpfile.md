@@ -1,7 +1,6 @@
 #Tabs
 
-##Course
-The first tab contains overview information.
+##Core
 
 **Coursetype**: Select title.
 
